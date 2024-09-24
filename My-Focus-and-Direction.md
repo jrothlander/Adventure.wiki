@@ -1,0 +1,7 @@
+This is an academic project for learning game design in JavaScript, HTML, and using the canvas. The following details have been added for other students that want to review the code and design. 
+
+I developed this game for a competition to write a game based on _**Adventure**_ in less than 30-days without using any 3rd party libraries. I worked on this a few hours a day, a few days a week over the course of about three weeks. While the core of the game is here, it is not production ready. But it is very close. 
+
+My goal has been to recreate the game as close as possible to the original, adding a few new surprises along the way to keep it interesting. I was hoping to encounter many of the same issues that Robinett had to deal with back in 1979 when developing the original, which I think I did when comes to building the map, getting oddies around the various game assets like the bridge and magnet to work.  
+
+Much of the firsts found in _**Adventure**_ would become standard in many other popular games. For example, PacMan is very similar in functionality and has many of the same features. To demonstrate this, I added my own Easter egg of sorts in the lowest right positioned room. While Adventure was released the same year as PacMan, it was probably too late to have really effected the design of PacMan. But it is hard to imagine some of Robinett's features didn't inspire  them. Either way, many games were inspired by his accomplishments and he deserves the credit for being the first. 
